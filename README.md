@@ -179,10 +179,10 @@ SUPABASE_KEY = os.getenv("SUPABASE_KEY")
 
 | Metrik | Nilai |
 |---|---|
-| Accuracy | *(isi dari hasil skripsi)* |
-| Weighted F1-Score | *(isi dari hasil skripsi)* |
-| Weighted Precision | *(isi dari hasil skripsi)* |
-| Weighted Recall | *(isi dari hasil skripsi)* |
+| Accuracy | 0.99701 |
+| Weighted F1-Score | 0.99700 |
+| Weighted Precision | 0.99702 |
+| Weighted Recall | 0.99701 |
 
 Detail lengkap tersedia di halaman **Model Evaluation** pada dashboard admin aplikasi.
 
